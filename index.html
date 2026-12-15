@@ -1,0 +1,649 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff3df">
+<title>My Creative E-Portfolio | Cybersecurity</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #fff3df;
+  --paper: #fffaf0;
+  --ink: #29251f;
+  --pink: #f5a9bd;
+  --yellow: #f5d64e;
+  --orange: #f28b43;
+  --green: #86b98b;
+  --purple: #b7a0d9;
+  --line: #29251f;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.top-strip {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 9px 15px;
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.marquee {
+  display: inline-block;
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(255,243,223,.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 6%;
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.logo span { color: #d66a75; }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.nav-links a:hover { color: #c65d64; }
+
+.menu-toggle {
+  display: none;
+  border: 2px solid var(--ink);
+  border-radius: 50px;
+  background: var(--yellow);
+  padding: 8px 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 75px 8% 85px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 2px solid var(--ink);
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 750px;
+  position: relative;
+  z-index: 2;
+}
+
+.eyebrow {
+  display: inline-block;
+  border: 1.5px solid var(--ink);
+  border-radius: 50px;
+  padding: 9px 15px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  background: var(--paper);
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(52px, 9vw, 105px);
+  line-height: .92;
+  letter-spacing: -6px;
+  margin: 0;
+  font-weight: 900;
+}
+
+h1 .highlight {
+  color: #d66b72;
+  display: block;
+}
+
+.hero-description {
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 480px;
+  margin: 27px 0;
+}
+
+.primary-button {
+  display: inline-block;
+  background: var(--yellow);
+  border: 2px solid var(--ink);
+  border-radius: 50px;
+  padding: 14px 23px;
+  font-weight: 800;
+  font-size: 13px;
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: .2s;
+}
+
+.primary-button:hover {
+  transform: translate(3px,3px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.hero-note {
+  margin-left: 13px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+}
+
+.doodle {
+  position: absolute;
+  pointer-events: none;
+  animation: float 4s ease-in-out infinite;
+}
+
+.doodle.star { font-size: 65px; top: 15%; right: 14%; }
+.doodle.flower { font-size: 76px; bottom: 12%; right: 8%; animation-delay: 1s; }
+.doodle.lock { font-size: 64px; top: 30%; right: 30%; animation-delay: 2s; }
+.doodle.laptop { font-size: 90px; bottom: 8%; right: 31%; animation-delay: .5s; }
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-17px) rotate(5deg); }
+}
+
+.section {
+  padding: 75px 7%;
+  border-bottom: 2px solid var(--ink);
+  scroll-margin-top: 75px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.section-heading h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(37px, 6vw, 66px);
+  line-height: .95;
+  letter-spacing: -3px;
+  margin: 0;
+  font-weight: 900;
+}
+
+.section-number {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50px;
+  padding: 8px 12px;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1.4fr .8fr;
+  gap: 20px;
+}
+
+.panel {
+  border: 2px solid var(--ink);
+  border-radius: 17px;
+  padding: 28px;
+  overflow: hidden;
+  position: relative;
+}
+
+.panel p { line-height: 1.8; }
+
+.yellow { background: var(--yellow); }
+.pink { background: var(--pink); }
+.orange { background: var(--orange); }
+.green { background: var(--green); }
+.purple { background: var(--purple); }
+.paper { background: var(--paper); }
+
+.panel h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 29px;
+  line-height: 1.05;
+  margin: 0 0 15px;
+}
+
+.sticker {
+  font-size: 62px;
+  text-align: center;
+  margin: 8px 0;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  border-radius: 50px;
+  padding: 7px 12px;
+  margin: 5px 4px 0 0;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.career-card {
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  padding: 23px;
+  min-height: 235px;
+  transition: transform .25s;
+}
+
+.career-card:hover { transform: translateY(-7px) rotate(-1deg); }
+.career-card .icon { font-size: 43px; }
+.career-card h3 { font-size: 21px; margin: 15px 0 8px; }
+.career-card p { font-size: 13px; line-height: 1.7; }
+
+.future-grid, .skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 17px;
+}
+
+.future-card, .skill-card {
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.future-card h3, .skill-card h3 { margin-top: 0; }
+
+.timeline {
+  border-left: 3px solid var(--ink);
+  margin: 25px 0 0 12px;
+  padding-left: 28px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.timeline-item:before {
+  content: "";
+  width: 15px;
+  height: 15px;
+  background: var(--pink);
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  position: absolute;
+  left: -38px;
+  top: 2px;
+}
+
+.timeline-item h3 { margin: 0 0 7px; }
+
+.reflection-box {
+  background: var(--ink);
+  color: var(--cream);
+  border-radius: 18px;
+  padding: 32px;
+}
+
+.reflection-box h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 32px;
+  margin-top: 0;
+}
+
+footer {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 35px 7%;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+footer strong { color: var(--yellow); }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
+
+@media(max-width: 760px) {
+  nav { flex-wrap: wrap; }
+  .menu-toggle { display: block; }
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+  .nav-links.open { display: flex; }
+  .hero { min-height: 560px; padding: 65px 7%; }
+  h1 { letter-spacing: -3px; }
+  .doodle.star { right: 5%; top: 8%; }
+  .doodle.lock { right: 8%; top: 45%; }
+  .doodle.laptop { right: 5%; bottom: 5%; }
+  .intro-grid, .career-grid, .future-grid, .skills-grid {
+    grid-template-columns: 1fr;
+  }
+  .section { padding: 55px 6%; }
+  .section-heading { align-items: flex-start; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-strip">
+  <div class="marquee">
+    ✳ MY CREATIVE E-PORTFOLIO ✳ EXPLORING TECHNOLOGY & SECURITY ✳ MY ACADEMIC JOURNEY ✳ MY CREATIVE E-PORTFOLIO ✳ EXPLORING TECHNOLOGY & SECURITY ✳ MY ACADEMIC JOURNEY ✳
+  </div>
+</div>
+
+<nav>
+  <a class="logo" href="#home">MY PORTFOLIO<span> ✳</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Toggle navigation">MENU ☰</button>
+  <div class="nav-links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#careers">Careers</a>
+    <a href="#selected">My Choice</a>
+    <a href="#future">Future</a>
+    <a href="#skills">Skills</a>
+    <a href="#plan">My Plan</a>
+    <a href="#reflection">Reflection</a>
+    <a href="#evidence">Evidence</a>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">✳ CSA30203 · INDIVIDUAL E-PORTFOLIO</div>
+    <h1>HELLO,<span class="highlight">WORLD!</span></h1>
+    <h2 style="font-family:'Space Grotesk';font-size:clamp(21px,3vw,30px);margin:18px 0 0;">A journey into technology & cybersecurity.</h2>
+    <p class="hero-description">
+      Welcome to my digital space! Explore my academic journey,
+      computing interests, career exploration and personal development
+      towards a future in cybersecurity.
+    </p>
+    <a href="#about" class="primary-button">EXPLORE MY JOURNEY ↗</a>
+    <span class="hero-note">SCROLL TO EXPLORE ↓</span>
+  </div>
+  <div class="doodle star" aria-hidden="true">✳</div>
+  <div class="doodle flower" aria-hidden="true">🌼</div>
+  <div class="doodle lock" aria-hidden="true">🔐</div>
+  <div class="doodle laptop" aria-hidden="true">💻</div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-heading">
+    <h2>A LITTLE<br>ABOUT ME.</h2>
+    <span class="section-number">01 / INTRODUCTION</span>
+  </div>
+  <div class="intro-grid">
+    <div class="panel yellow reveal">
+      <h3>Hi, I'm Mahnushri!</h3>
+      <p>
+        I am a Computer Science student specialising in Internet Computing.
+        I enjoy exploring technology, developing practical projects and
+        learning how digital systems work. This portfolio presents my
+        academic background, interests, skills and career direction.
+      </p>
+      <p><strong>My current focus:</strong> Understanding how technology
+        and network security work together to create safer digital systems.</p>
+      <span class="tag">Computer Science</span>
+      <span class="tag">Internet Computing</span>
+      <span class="tag">Technology</span>
+    </div>
+    <div class="panel pink reveal">
+      <div class="sticker">👩🏻‍💻</div>
+      <h3>My profile</h3>
+      <p>Computer Science Student</p>
+      <p>Area of interest: IoT & Cybersecurity</p>
+      <p>University: Universiti Sultan Zainal Abidin</p>
+      <p><em>Profile photograph coming soon!</em></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="careers">
+  <div class="section-heading">
+    <h2>CAREER<br>EXPLORATION.</h2>
+    <span class="section-number">02 / DISCOVERY</span>
+  </div>
+  <p>Exploring three career pathways that connect computing with network security.</p>
+  <div class="career-grid">
+    <article class="career-card yellow reveal">
+      <div class="icon">📡</div>
+      <h3>IoT Security Engineer</h3>
+      <p>Protects connected devices, IoT networks and communication between smart systems.</p>
+    </article>
+    <article class="career-card orange reveal">
+      <div class="icon">🌐</div>
+      <h3>Network Security Engineer</h3>
+      <p>Protects network infrastructure through security controls, monitoring and threat prevention.</p>
+    </article>
+    <article class="career-card green reveal">
+      <div class="icon">🛡️</div>
+      <h3>Cybersecurity Analyst</h3>
+      <p>Identifies security threats, investigates incidents and supports organisational security.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="selected">
+  <div class="section-heading">
+    <h2>MY CAREER<br>CHOICE.</h2>
+    <span class="section-number">03 / DIRECTION</span>
+  </div>
+  <div class="panel purple reveal">
+    <div class="sticker">🔐</div>
+    <h3>My selected career: IoT Security Engineer</h3>
+    <p>
+      This is my proposed career direction because it connects the world
+      of connected devices with the importance of protecting digital
+      communication, information and systems.
+    </p>
+    <h3>Where network security matters</h3>
+    <p>Device authentication · Secure communication · Data protection ·
+      Network monitoring · Access control</p>
+    <p><em>Detailed career justification and responsibilities will be added here.</em></p>
+  </div>
+</section>
+
+<section class="section" id="future">
+  <div class="section-heading">
+    <h2>WHAT'S<br>NEXT?</h2>
+    <span class="section-number">04 / FUTURE</span>
+  </div>
+  <div class="future-grid">
+    <article class="future-card yellow reveal">
+      <div class="sticker">🤖</div>
+      <h3>Artificial Intelligence</h3>
+      <p>Explore how AI-assisted security tools may change threat detection and monitoring.</p>
+    </article>
+    <article class="future-card pink reveal">
+      <div class="sticker">🌍</div>
+      <h3>Expansion of IoT</h3>
+      <p>Understand the growing need to secure connected devices, networks and data.</p>
+    </article>
+  </div>
+  <p><em>Future developments, impacts and new skills will be explored in detail.</em></p>
+</section>
+
+<section class="section" id="skills">
+  <div class="section-heading">
+    <h2>MY SKILLS &<br>GROWTH.</h2>
+    <span class="section-number">05 / SELF-ASSESSMENT</span>
+  </div>
+  <div class="skills-grid">
+    <article class="skill-card green reveal">
+      <h3>✳ Existing strengths</h3>
+      <p>Programming, IoT project experience, problem-solving, teamwork and communication.</p>
+      <p><em>Specific evidence and current competency levels to be added.</em></p>
+    </article>
+    <article class="skill-card orange reveal">
+      <h3>✳ Areas to improve</h3>
+      <p>Network security fundamentals, secure device communication, security tools and practical experience.</p>
+      <p><em>Competency gaps will be assessed against career requirements.</em></p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="plan">
+  <div class="section-heading">
+    <h2>MY ROAD<br>MAP.</h2>
+    <span class="section-number">06 / DEVELOPMENT</span>
+  </div>
+  <div class="panel yellow reveal">
+    <h3>Small steps, bigger goals.</h3>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Short-term goals</h3>
+        <p>Strengthen cybersecurity and networking fundamentals through structured learning.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Medium-term goals</h3>
+        <p>Complete practical labs, relevant courses and security-related projects.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Long-term goals</h3>
+        <p>Build a professional portfolio and prepare for an entry-level security role.</p>
+      </div>
+    </div>
+    <p><em>Specific actions, measurable evidence and timelines will be developed.</em></p>
+  </div>
+</section>
+
+<section class="section" id="reflection">
+  <div class="section-heading">
+    <h2>THOUGHTS &<br>REFLECTIONS.</h2>
+    <span class="section-number">07 / PERSONAL REFLECTION</span>
+  </div>
+  <div class="reflection-box reveal">
+    <div class="sticker">💭</div>
+    <h3>Learning is a journey.</h3>
+    <p>
+      This portfolio is an opportunity to reflect on what I have learned,
+      recognise my strengths, identify areas for improvement and take
+      responsibility for my future development.
+    </p>
+    <p><em>My personal reflection and first development commitment will be added here.</em></p>
+  </div>
+</section>
+
+<section class="section" id="evidence">
+  <div class="section-heading">
+    <h2>PROOF OF<br>PROGRESS.</h2>
+    <span class="section-number">08 / EVIDENCE</span>
+  </div>
+  <div class="intro-grid">
+    <div class="panel green reveal">
+      <h3>My work & achievements</h3>
+      <p>Academic projects, practical activities, training records, certificates and relevant professional development.</p>
+      <p><em>Project images and supporting evidence will be added here.</em></p>
+    </div>
+    <div class="panel pink reveal">
+      <h3>References & resources</h3>
+      <p>Career information, industry reports, job advertisements, certification resources and academic references.</p>
+      <p><em>Full references will be listed here.</em></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><strong>MY CREATIVE E-PORTFOLIO ✳</strong></p>
+  <p>CSA30203 · Special Topics in Computer Network Security</p>
+  <p>Designed with curiosity, creativity and a love for technology.</p>
+  <p>© 2026 Mahnushri · GitHub Pages</p>
+</footer>
+
+<script>
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', isOpen);
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
