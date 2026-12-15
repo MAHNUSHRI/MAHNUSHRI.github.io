@@ -291,6 +291,99 @@ h1 .highlight {
 .career-card .icon { font-size: 43px; }
 .career-card h3 { font-size: 21px; margin: 15px 0 8px; }
 .career-card p { font-size: 13px; line-height: 1.7; }
+  
+/* Interactive career cards */
+.career-card-trigger {
+  all: unset;
+  display: block;
+  width: 100%;
+  cursor: pointer;
+}
+
+.career-card-trigger:focus-visible {
+  outline: 3px dashed var(--ink);
+  outline-offset: 5px;
+  border-radius: 10px;
+}
+
+.career-card {
+  cursor: pointer;
+}
+
+.career-card .view-details {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 13px;
+  border: 1.5px solid var(--ink);
+  border-radius: 30px;
+  background: var(--paper);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.career-detail {
+  margin-top: 25px;
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  background: var(--paper);
+  padding: clamp(20px, 4vw, 38px);
+}
+
+.career-detail[hidden],
+.career-grid[hidden] {
+  display: none;
+}
+
+.career-detail h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 23px;
+  margin: 25px 0 10px;
+}
+
+.career-detail p,
+.career-detail li {
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.career-detail li {
+  margin-bottom: 13px;
+}
+
+.career-detail .career-detail-intro {
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.career-detail .back-button {
+  display: inline-block;
+  border: 2px solid var(--ink);
+  border-radius: 50px;
+  padding: 11px 18px;
+  background: var(--yellow);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 12px;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: .2s;
+}
+
+.career-detail .back-button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.career-detail .reference-list {
+  padding-left: 20px;
+  overflow-wrap: anywhere;
+}
+
+.career-detail .reference-list a {
+  text-decoration: underline;
+  font-weight: 700;
+}
+
 
 .future-grid, .skills-grid {
   display: grid;
@@ -639,30 +732,202 @@ footer strong { color: var(--yellow); }
   </div>
 </section>
 
+
 <section class="section" id="careers">
+
   <div class="section-heading">
     <h2>CAREER<br>EXPLORATION.</h2>
     <span class="section-number">02 / DISCOVERY</span>
   </div>
-  <p>Exploring three career pathways that connect computing with network security.</p>
-  <div class="career-grid">
+
+  <p>Explore three career pathways that connect computing with network security. Select a career to learn more about its responsibilities, skills and opportunities.</p>
+
+  <!-- CAREER CARDS -->
+  <div class="career-grid" id="careerCards">
+
     <article class="career-card yellow reveal">
-      <div class="icon">📡</div>
-      <h3>IoT Security Engineer</h3>
-      <p>Protects connected devices, IoT networks and communication between smart systems.</p>
+      <button class="career-card-trigger" data-career-open="iot"
+              aria-label="Explore IoT Security Engineer">
+        <div class="icon">📡</div>
+        <h3>IoT Security Engineer</h3>
+        <p>Protects connected devices, embedded systems and communication networks against security threats.</p>
+        <span class="view-details">EXPLORE CAREER ↗</span>
+      </button>
     </article>
+
     <article class="career-card orange reveal">
       <div class="icon">🌐</div>
       <h3>Network Security Engineer</h3>
       <p>Protects network infrastructure through security controls, monitoring and threat prevention.</p>
+      <span class="view-details">DETAILS COMING SOON</span>
     </article>
+
     <article class="career-card green reveal">
       <div class="icon">🛡️</div>
       <h3>Cybersecurity Analyst</h3>
       <p>Identifies security threats, investigates incidents and supports organisational security.</p>
+      <span class="view-details">DETAILS COMING SOON</span>
     </article>
+
+  </div>
+
+  <!-- IOT SECURITY ENGINEER DETAILS -->
+  <div class="career-detail" id="iotDetails" hidden>
+
+    <button class="back-button" id="backToCareers">
+      ← BACK TO CAREERS
+    </button>
+
+    <div style="margin-top:28px;">
+      <span class="tag">PREFERRED CAREER</span>
+      <span class="tag">IoT SECURITY</span>
+      <h2 style="font-family:'Space Grotesk';font-size:clamp(29px,5vw,43px);margin:18px 0 8px;">
+        IoT Security Engineer
+      </h2>
+      <p class="career-detail-intro">
+        Protecting connected devices, embedded systems and their communication networks from cybersecurity threats.
+      </p>
+    </div>
+
+    <hr>
+
+    <!-- CAREER OVERVIEW -->
+    <h3>01. Career Overview</h3>
+    <p>
+      An IoT Security Engineer is responsible for protecting Internet of Things (IoT) devices, embedded systems and their communication networks from cybersecurity threats. This role focuses on identifying security weaknesses in connected devices, protecting information exchanged between devices and ensuring that only authorised users and systems can access IoT environments.
+    </p>
+    <p>
+      For example, in a smart healthcare environment, an IoT Security Engineer helps secure connected patient-monitoring devices by protecting the information they collect and transmit, restricting unauthorised access and ensuring that device software is updated securely.
+    </p>
+
+    <!-- RESPONSIBILITIES -->
+    <h3>02. Main Responsibilities</h3>
+    <ol>
+      <li>
+        <strong>Identify IoT Security Vulnerabilities</strong>
+        <p>Examine IoT devices, firmware and communication networks to identify weaknesses such as insecure configurations, outdated software and insufficient access controls. These weaknesses could allow attackers to access or manipulate connected devices.</p>
+      </li>
+      <li>
+        <strong>Implement Security Measures</strong>
+        <p>Apply security mechanisms such as device authentication, access control and encryption to protect IoT devices and the information they exchange. This helps ensure that only authorised users and systems can communicate with connected devices.</p>
+      </li>
+      <li>
+        <strong>Monitor and Respond to Security Threats</strong>
+        <p>Monitor device activities, communication records and security alerts to identify suspicious behaviour. When a potential attack occurs, investigate the issue, identify affected devices and apply appropriate measures to reduce further risks.</p>
+      </li>
+    </ol>
+
+    <!-- TECHNICAL SKILLS -->
+    <h3>03. Key Technical Skills</h3>
+    <ol>
+      <li>
+        <strong>Networking and Network Security</strong>
+        <p>Understand IP addressing, network protocols and wireless communication technologies such as Wi-Fi and Bluetooth. This knowledge is important for examining how IoT devices communicate and securing data transmitted between devices, gateways and cloud platforms.</p>
+      </li>
+      <li>
+        <strong>IoT Devices and Embedded Systems</strong>
+        <p>Understand microcontrollers, sensors and firmware to examine how IoT devices operate. This includes identifying insecure device configurations, weaknesses in firmware and problems with device authentication.</p>
+      </li>
+      <li>
+        <strong>Programming and Security Testing</strong>
+        <p>Use programming languages such as Python, C or C++ to develop, examine and test IoT systems. Security testing skills are useful for checking device behaviour, identifying software vulnerabilities and evaluating whether security measures work correctly.</p>
+      </li>
+    </ol>
+
+    <p><strong>Connection to my current skills:</strong> My experience with Arduino and IoT projects has provided me with a foundation in microcontrollers, sensors and connected devices. I also have experience developing mobile applications using Flutter and Dart. However, I need to strengthen my networking, secure programming and vulnerability assessment knowledge to prepare for this career.</p>
+
+    <!-- PERSONAL SKILLS -->
+    <h3>04. Personal Skills</h3>
+    <ol>
+      <li>
+        <strong>Technical Problem-Solving</strong>
+        <p>Investigate issues such as devices connecting to unauthorised networks, insecure communication or unexpected device behaviour. The ability to identify the cause and implement suitable solutions helps maintain the security of IoT systems.</p>
+      </li>
+      <li>
+        <strong>Attention to Detail</strong>
+        <p>Carefully examine device configurations, firmware versions, access permissions and communication records. Small weaknesses, such as outdated firmware or unnecessary open network services, may create opportunities for attackers.</p>
+      </li>
+      <li>
+        <strong>Communication and Teamwork</strong>
+        <p>Work with hardware developers, software developers and network engineers to discuss security weaknesses and recommend improvements. Clear communication helps ensure that security requirements are considered throughout the development and maintenance of IoT products.</p>
+      </li>
+    </ol>
+
+    <!-- QUALIFICATIONS -->
+    <h3>05. Qualifications and Certifications</h3>
+
+    <p><strong>Academic qualification</strong></p>
+    <ul>
+      <li>Bachelor's degree in Computer Science, Cybersecurity, Computer Engineering, Information Technology or a related field.</li>
+    </ul>
+
+    <p><strong>Relevant professional certifications</strong></p>
+    <ol>
+      <li>
+        <strong>CompTIA Security+</strong>
+        <p>Develops foundational knowledge of cybersecurity threats, security controls, risk management and incident response.</p>
+      </li>
+      <li>
+        <strong>Cisco Certified Network Associate (CCNA)</strong>
+        <p>Develops networking knowledge, including IP connectivity, network access and fundamental security concepts.</p>
+      </li>
+      <li>
+        <strong>Certified Ethical Hacker (CEH)</strong>
+        <p>Introduces ethical hacking techniques used to examine systems, identify vulnerabilities and understand potential attack methods.</p>
+      </li>
+    </ol>
+    <p><em>These certifications are examples of professional development options. They are not compulsory requirements for every IoT Security Engineer position.</em></p>
+
+    <!-- INDUSTRIES -->
+    <h3>06. Industries and Career Progression</h3>
+    <ol>
+      <li>
+        <strong>Healthcare</strong>
+        <p>Securing connected medical devices, remote patient-monitoring systems and medical data communication.</p>
+      </li>
+      <li>
+        <strong>Manufacturing</strong>
+        <p>Protecting industrial sensors, connected machinery and automated production systems from unauthorised access and cyberattacks.</p>
+      </li>
+      <li>
+        <strong>Smart Cities</strong>
+        <p>Securing connected traffic systems, smart surveillance devices and other network-connected infrastructure.</p>
+      </li>
+    </ol>
+
+    <p><strong>Possible career progression:</strong></p>
+    <p>Junior IoT Security Engineer → IoT Security Engineer → Senior IoT Security Engineer → IoT Security Architect / IoT Security Manager.</p>
+
+    <!-- REFERENCES -->
+    <div class="panel pink" style="margin-top:30px;">
+      <h3>07. References and Further Reading</h3>
+      <p>These publications provide guidance on IoT device cybersecurity, security capabilities and protecting connected products.</p>
+      <ol class="reference-list">
+        <li>
+          National Institute of Standards and Technology. (2020).
+          <em>IoT device cybersecurity capability core baseline (NIST IR 8259A).</em>
+          <a href="https://doi.org/10.6028/NIST.IR.8259A" target="_blank" rel="noopener">Read publication ↗</a>
+        </li>
+        <li>
+          National Institute of Standards and Technology. (2021).
+          <em>IoT non-technical supporting capability core baseline (NIST IR 8259B).</em>
+          <a href="https://doi.org/10.6028/NIST.IR.8259B" target="_blank" rel="noopener">Read publication ↗</a>
+        </li>
+        <li>
+          National Institute of Standards and Technology. (2026).
+          <em>Foundational cybersecurity activities for IoT product manufacturers (NIST IR 8259 Rev. 1).</em>
+          <a href="https://doi.org/10.6028/NIST.IR.8259r1" target="_blank" rel="noopener">Read publication ↗</a>
+        </li>
+      </ol>
+    </div>
+
+    <button class="back-button" id="backToCareersBottom" style="margin-top:25px;">
+      ← BACK TO CAREERS
+    </button>
+
   </div>
 </section>
+
 
 <section class="section" id="selected">
   <div class="section-heading">
@@ -793,6 +1058,30 @@ footer strong { color: var(--yellow); }
 </footer>
 
 <script>
+
+// Career card interaction
+const careerCards = document.getElementById('careerCards');
+const iotDetails = document.getElementById('iotDetails');
+
+function openIoTDetails() {
+  careerCards.hidden = true;
+  iotDetails.hidden = false;
+  iotDetails.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function backToCareers() {
+  iotDetails.hidden = true;
+  careerCards.hidden = false;
+  careerCards.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+document.querySelectorAll('[data-career-open="iot"]').forEach(button => {
+  button.addEventListener('click', openIoTDetails);
+});
+
+document.getElementById('backToCareers').addEventListener('click', backToCareers);
+document.getElementById('backToCareersBottom').addEventListener('click', backToCareers);
+
 const menuToggle = document.getElementById('menuToggle');
 const navLinks = document.getElementById('navLinks');
 
