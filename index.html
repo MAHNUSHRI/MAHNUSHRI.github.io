@@ -587,7 +587,8 @@ footer strong { color: var(--yellow); }
   white-space: nowrap;
 }
  
-/* Supporting Evidence Cards */
+/
+/* SUPPORTING EVIDENCE CARDS */
 
 .evidence-grid {
   display: grid;
@@ -597,7 +598,13 @@ footer strong { color: var(--yellow); }
 }
 
 .evidence-card {
+  width: 100%;
   min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  box-sizing: border-box;
 }
 
 .evidence-image {
@@ -605,13 +612,13 @@ footer strong { color: var(--yellow); }
   aspect-ratio: 1 / 1;
   height: auto;
   min-height: 0;
+  margin-bottom: 16px;
   border: 1px dashed rgba(0,0,0,0.35);
   border-radius: 10px;
-  margin-bottom: 16px;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
   background: #fff3df;
 }
 
@@ -632,89 +639,20 @@ footer strong { color: var(--yellow); }
   line-height: 1.6;
 }
 
+/* TABLET */
 @media (max-width: 1100px) {
   .evidence-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
+/* MOBILE */
 @media (max-width: 600px) {
   .evidence-grid {
     grid-template-columns: 1fr;
   }
 }
 
-
-.evidence-card {
-  border: 2px solid var(--ink);
-  border-radius: 16px;
-  padding: 20px;
-}
-
-.evidence-image {
-  width: 100%;
-  min-height: 190px;
-  border: 1px dashed rgba(0,0,0,0.35);
-  border-radius: 10px;
-  margin-bottom: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
-.evidence-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-/* Centre the fifth evidence card */
-.evidence-card:last-child {
-  grid-column: 1 / -1;
-  width: 50%;
-  justify-self: center;
-}
-
-@media (max-width: 700px) {
-  .evidence-card:last-child {
-    width: 100%;
-  }
-}
- .evidence-image {
-  width: 100%;
-  height: 220px;
-  border-radius: 10px;
-  margin-bottom: 16px;
-  overflow: hidden;
-}
-
-.evidence-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-/* Square supporting evidence images */
-.evidence-image {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  height: auto;
-  min-height: 0;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #fff3df;
-}
-
-.evidence-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-}
   /* RETRO CYBERSECURITY LAPTOP */
 .hero-laptop {
   position: absolute;
