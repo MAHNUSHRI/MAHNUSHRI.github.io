@@ -598,13 +598,16 @@ footer strong { color: var(--yellow); }
   display: block;
 }
 
-.evidence-card h3 {
-  margin-top: 0;
+/* Centre the fifth evidence card */
+.evidence-card:last-child {
+  grid-column: 1 / -1;
+  width: 50%;
+  justify-self: center;
 }
 
 @media (max-width: 700px) {
-  .evidence-grid {
-    grid-template-columns: 1fr;
+  .evidence-card:last-child {
+    width: 100%;
   }
 }
  
