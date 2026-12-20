@@ -664,6 +664,93 @@ footer strong { color: var(--yellow); }
   object-fit: contain;
   display: block;
 }
+  /* RETRO CYBERSECURITY LAPTOP */
+.hero-laptop {
+  position: absolute;
+  width: 370px;
+  height: 300px;
+  right: 12%;
+  top: 25%;
+  z-index: 1;
+  transform: rotate(-5deg);
+}
+
+/* Laptop screen */
+.laptop-screen {
+  width: 290px;
+  height: 190px;
+  margin: 0 auto;
+  background: #bba0df;
+  border: 9px solid #29251f;
+  border-radius: 20px;
+  outline: 5px solid #f2a5b9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 0 0 5px #fff0df;
+}
+
+/* Lock on screen */
+.laptop-screen span {
+  font-size: 75px;
+  filter: drop-shadow(3px 4px 0 #29251f);
+}
+
+/* Laptop keyboard base */
+.laptop-keyboard {
+  width: 355px;
+  height: 85px;
+  margin: -2px auto 0;
+  background: #f5b2c5;
+  border: 5px solid #29251f;
+  border-radius: 8px 8px 24px 24px;
+  transform: perspective(180px) rotateX(12deg);
+  box-shadow: 0 9px 0 #29251f;
+  position: relative;
+}
+
+/* Keyboard keys */
+.laptop-keys {
+  width: 245px;
+  height: 35px;
+  margin: 10px auto;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #bba0df 0 22px,
+      #29251f 22px 24px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      #bba0df 0 14px,
+      #29251f 14px 16px
+    );
+  border: 2px solid #29251f;
+  border-radius: 5px;
+}
+
+/* Trackpad */
+.laptop-trackpad {
+  width: 75px;
+  height: 20px;
+  margin: -2px auto;
+  background: #fff0df;
+  border: 2px solid #29251f;
+  border-radius: 5px;
+}
+
+/* Mobile positioning */
+@media (max-width: 760px) {
+  .hero-laptop {
+    width: 250px;
+    height: 210px;
+    right: 5%;
+    top: auto;
+    bottom: 2%;
+    transform: scale(.7) rotate(-5deg);
+    transform-origin: bottom right;
+  }
+}
 </style>
 </head>
 
