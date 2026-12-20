@@ -846,6 +846,54 @@ footer strong { color: var(--yellow); }
     padding: 10px 17px 22px;
   }
 }
+  /* REFLECTION READ MORE */
+
+.reflection-more {
+  margin-top: 22px;
+  border-top: 1px solid rgba(255,255,255,.3);
+  padding-top: 15px;
+}
+
+.reflection-more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #f5d64e;
+  list-style: none;
+}
+
+.reflection-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.reflection-more summary span {
+  transition: transform .2s ease;
+}
+
+.reflection-more[open] summary span {
+  transform: rotate(180deg);
+}
+
+.reflection-extra {
+  padding-top: 15px;
+  animation: reflectionReveal .35s ease;
+}
+
+@keyframes reflectionReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 </style>
 </head>
 
@@ -2183,57 +2231,80 @@ footer strong { color: var(--yellow); }
     <span class="section-number">07 / PERSONAL REFLECTION</span>
   </div>
 
-  <div class="reflection-box reveal">
-    <div class="sticker">💭</div>
+<div class="reflection-box reveal">
+  <div class="sticker">💭</div>
 
-    <h3>My Career Exploration Reflection</h3>
+  <h3>My Career Exploration Reflection</h3>
 
-    <p>
-      Exploring the career of an IoT Security Engineer has helped
-      me understand that working with connected devices involves
-      more than developing hardware or making devices communicate.
-      These systems must also be protected against security threats,
-      including unauthorised access, insecure communication and
-      vulnerabilities in device software.
-    </p>
+  <!-- FIRST PARAGRAPH -->
+  <p>
+    Exploring the career of an IoT Security Engineer has helped me
+    understand that working with connected devices involves more
+    than developing hardware or making devices communicate. My own
+    Fire Alert System sends alerts through Telegram, and I now realise
+    that it depends on a network connection that also needs to be
+    protected. These systems must be defended against threats such as
+    unauthorised access, insecure communication and vulnerabilities
+    in device software.
+  </p>
 
-    <p>
-      Through this career exploration, my understanding of
-      Computer Network Security has developed. Previously, I mainly
-      viewed networking as a way for devices to exchange information.
-      I now understand that protecting these connections is equally
-      important. Concepts such as encryption, authentication,
-      access control and network monitoring play an essential role
-      in maintaining secure IoT environments.
-    </p>
+  <!-- SECOND PARAGRAPH -->
+  <p>
+    Through this career exploration, my understanding of Computer
+    Network Security has changed. Before, I mainly saw networking as
+    a way for devices to exchange information. Now I understand that
+    protecting these connections matters just as much. Encryption,
+    authentication, access control and network monitoring are what
+    keep an IoT environment safe, and I had not applied any of them
+    to my own projects.
+  </p>
 
-    <p>
-      My experience with Arduino, sensors, microcontrollers and
-      programming provides a useful foundation for this career.
-      In addition, my experience with Flutter and Dart has introduced
-      me to application development, while my involvement in RoboPRO
-      has helped me develop communication, teamwork and
-      problem-solving skills.
-    </p>
+  <!-- READ MORE -->
+  <details class="reflection-more">
+    <summary>READ MORE <span>↓</span></summary>
 
-    <p>
-      However, I recognise that my most important competency gap
-      is my limited practical knowledge of network security and
-      IoT security testing. Although I have experience developing
-      and working with IoT devices, I still need to learn how to
-      identify vulnerabilities and apply appropriate security
-      measures to protect them.
-    </p>
+    <div class="reflection-extra">
 
-    <p>
-      My first commitment is to strengthen my knowledge of IoT
-      and cybersecurity through structured learning and practical
-      exercises. I intend to apply what I learn to future IoT
-      projects, gradually developing the technical skills needed
-      to pursue my chosen career.
-    </p>
+      <p>
+        My experience with Arduino, sensors, microcontrollers and
+        programming provides a useful foundation for this career.
+        In addition, my experience with Flutter and Dart has introduced
+        me to application development, while my involvement in RoboPRO
+        has helped me develop communication, teamwork and
+        problem-solving skills.
+      </p>
 
-  </div>
+      <p>
+        However, I recognise that my most important competency gap
+        is my limited practical knowledge of network security and
+        IoT security testing. Although I have experience developing
+        and working with IoT devices, I still need to learn how to
+        identify vulnerabilities and apply appropriate security
+        measures to protect them.
+      </p>
+
+      <p>
+        My first commitment is to complete the Advanced Diploma in
+        Introduction to Internet of Things that I have already
+        started, followed by the UniSZA EduFlex short course on
+        Foundations of AI and Sustainability. Finishing these first
+        will strengthen my IoT foundation and my understanding of AI,
+        which I identified as an important future development.
+        Once they are done, I will begin the Google Cybersecurity
+        Professional Certificate in January 2027, starting with its
+        networking and Linux modules, because these are the gaps I
+        identified in my competency assessment. I will then continue
+        with the CERTNEXUS IoT Security course to apply these skills
+        directly to connected devices. By following this plan step
+        by step, I aim to turn my current beginner knowledge of
+        network security into practical skills for a career as an
+        IoT Security Engineer.
+      </p>
+
+    </div>
+  </details>
+
+</div>
 
 </section>
 
