@@ -751,6 +751,101 @@ footer strong { color: var(--yellow); }
     transform-origin: bottom right;
   }
 }
+  /* FUTURE PROSPECTS ACCORDION */
+
+.future-accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 25px;
+}
+
+.future-accordion {
+  border: 2px solid var(--ink);
+  border-radius: 17px;
+  overflow: hidden;
+}
+
+.future-accordion.yellow { background: #f5d64e; }
+.future-accordion.pink { background: #f5a9bd; }
+.future-accordion.green { background: #8bb990; }
+.future-accordion.purple { background: #bda4dc; }
+
+.future-accordion summary {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 19px 24px;
+  cursor: pointer;
+  list-style: none;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(17px, 2vw, 23px);
+  font-weight: 800;
+}
+
+.future-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-icon {
+  font-size: 32px;
+  min-width: 48px;
+  text-align: center;
+}
+
+.expand-label {
+  margin-left: auto;
+  background: #fff3df;
+  border: 1.5px solid var(--ink);
+  border-radius: 30px;
+  padding: 9px 16px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.future-accordion[open] .expand-label {
+  background: var(--ink);
+  color: #fff3df;
+}
+
+.accordion-content {
+  padding: 5px 28px 25px 90px;
+  border-top: 1px solid rgba(41,37,31,.3);
+  line-height: 1.7;
+}
+
+.accordion-content h3 {
+  margin-top: 18px;
+  font-size: 18px;
+}
+
+.accordion-content p,
+.accordion-content li {
+  font-size: 15px;
+}
+
+@media (max-width: 700px) {
+  .future-accordion summary {
+    gap: 10px;
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .accordion-icon {
+    font-size: 25px;
+    min-width: 32px;
+  }
+
+  .expand-label {
+    font-size: 9px;
+    padding: 7px 9px;
+  }
+
+  .accordion-content {
+    padding: 10px 17px 22px;
+  }
+}
 </style>
 </head>
 
@@ -1708,206 +1803,119 @@ footer strong { color: var(--yellow); }
 
 
 <section class="section" id="future">
+
   <div class="section-heading">
-   <h2>FUTURE PROSPECTS<br>& EMERGING DEVELOPMENTS.</h2>
+    <h2>FUTURE PROSPECTS & EMERGING DEVELOPMENTS.</h2>
     <span class="section-number">04 / FUTURE OUTLOOK</span>
   </div>
-  <div class="future-grid">
-    <article class="future-card yellow reveal">
-      <div class="sticker">🤖</div>
-      <h3>Artificial Intelligence</h3>
-      <p>Explore how AI-assisted security tools may change threat detection and monitoring.</p>
-    </article>
-    <article class="future-card pink reveal">
-      <div class="sticker">🌍</div>
-      <h3>Expansion of IoT</h3>
-      <p>Understand the growing need to secure connected devices, networks and data.</p>
-    </article>
-    <article class="future-card green reveal">
-  <div class="sticker">🔐</div>
-  <h3>Cybersecurity Automation</h3>
-  <p>Explore how automated security tools improve network monitoring, threat detection and incident response.</p>
-</article>
+
+  <div class="future-accordion-list">
+
+    <details class="future-accordion yellow">
+      <summary>
+        <span class="accordion-icon">🤖</span>
+        <span>AI in Cybersecurity</span>
+        <span class="expand-label">Expand to Read ↓</span>
+      </summary>
+
+      <div class="accordion-content">
+        <h3>Artificial Intelligence in Cybersecurity</h3>
+        <p>Artificial Intelligence (AI) is increasingly being used in cybersecurity to analyse network activities, identify unusual patterns and detect potential security threats. AI-powered tools can help security teams process large amounts of data and identify suspicious behaviour more efficiently.</p>
+
+        <h3>Impact on My Selected Career</h3>
+        <p>For an IoT Security Engineer, AI can support the detection of unusual communication between connected devices and identify possible cyberattacks. As IoT environments become more complex, AI-assisted security tools may help engineers monitor device activities and investigate potential threats more effectively.</p>
+        <p>However, engineers will still need to verify security alerts, identify false positives and make appropriate decisions when responding to threats.</p>
+
+        <h3>New Skills and Knowledge Required</h3>
+        <ul>
+          <li>Understanding AI-based threat detection tools.</li>
+          <li>Analysing security alerts and suspicious network activities.</li>
+          <li>Evaluating AI-generated results and identifying false positives.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="future-accordion pink">
+      <summary>
+        <span class="accordion-icon">🌍</span>
+        <span>The Growth of IoT</span>
+        <span class="expand-label">Expand to Read ↓</span>
+      </summary>
+
+      <div class="accordion-content">
+        <h3>Expansion of the Internet of Things (IoT)</h3>
+        <p>The use of IoT technology is expanding across industries such as healthcare, manufacturing, transportation and smart cities. More devices, including wearable technology, sensors and smart equipment, are becoming connected to communication networks.</p>
+
+        <h3>Impact on My Selected Career</h3>
+        <p>The increasing number of connected devices creates more potential entry points for cyberattacks. IoT Security Engineers will need to protect larger and more complex environments by identifying device vulnerabilities, securing communication channels and ensuring that only authorised devices can access networks.</p>
+        <p>This development will increase the importance of securing devices throughout their lifecycle, from initial configuration to software and firmware updates.</p>
+
+        <h3>New Skills and Knowledge Required</h3>
+        <ul>
+          <li>Conducting IoT vulnerability assessments.</li>
+          <li>Securing device configurations and firmware updates.</li>
+          <li>Implementing device authentication and secure communication.</li>
+          <li>Managing security across multiple connected devices.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="future-accordion green">
+      <summary>
+        <span class="accordion-icon">🔐</span>
+        <span>Smarter Security</span>
+        <span class="expand-label">Expand to Read ↓</span>
+      </summary>
+
+      <div class="accordion-content">
+        <h3>Cybersecurity Automation</h3>
+        <p>Cybersecurity automation involves using software and predefined rules to perform security tasks with less manual intervention. These tasks may include continuous network monitoring, generating security alerts, identifying suspicious connections and supporting incident response activities.</p>
+
+        <h3>Impact on My Selected Career</h3>
+        <p>For an IoT Security Engineer, automation can help monitor activities across multiple connected devices and identify suspicious behaviour more quickly. Automated security systems may also trigger predefined responses, such as alerting administrators or temporarily blocking suspicious connections.</p>
+        <p>Engineers will need to understand how to configure these systems, review their results and ensure that automated responses do not disrupt legitimate device communication.</p>
+
+        <h3>New Skills and Knowledge Required</h3>
+        <ul>
+          <li>Understanding security monitoring and SIEM tools.</li>
+          <li>Analysing system logs and security alerts.</li>
+          <li>Configuring automated monitoring rules.</li>
+          <li>Understanding incident response workflows and automated security controls.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="future-accordion purple">
+      <summary>
+        <span class="accordion-icon">🎯</span>
+        <span>My Future Preparation</span>
+        <span class="expand-label">Expand to Read ↓</span>
+      </summary>
+
+      <div class="accordion-content">
+        <h3>My Preparation for Future Changes</h3>
+        <p>To prepare for these developments, I intend to strengthen my knowledge of networking, cybersecurity and IoT security through my academic studies and independent learning.</p>
+
+        <ol>
+          <li><strong>Improve my technical foundation</strong>
+            <p>Learn more about network protocols, encryption, authentication and network security.</p>
+          </li>
+          <li><strong>Gain practical experience</strong>
+            <p>Apply security practices to IoT projects involving ESP32, Arduino, sensors and connected devices.</p>
+          </li>
+          <li><strong>Explore security tools</strong>
+            <p>Gain exposure to network monitoring platforms, SIEM tools and automated threat detection systems.</p>
+          </li>
+          <li><strong>Pursue professional development</strong>
+            <p>Explore relevant certifications such as CompTIA Security+ and Cisco CCNA as future learning goals.</p>
+          </li>
+        </ol>
+
+        <p>My aim is to continuously improve my technical abilities and stay updated with cybersecurity developments so that I can prepare myself for a future career as an IoT Security Engineer.</p>
+      </div>
+    </details>
+
   </div>
-  
-<!-- ARTIFICIAL INTELLIGENCE -->
-<div class="section-heading" style="margin-top:45px;">
-  <h2>AI IN<br>CYBERSECURITY.</h2>
-  <span class="section-number">04.1 / EMERGING DEVELOPMENT</span>
-</div>
-
-<div class="panel yellow reveal">
-  <h3>Artificial Intelligence in Cybersecurity</h3>
-
-  <p>
-    Artificial Intelligence (AI) is increasingly being used in
-    cybersecurity to analyse network activities, identify unusual
-    patterns and detect potential security threats. AI-powered tools
-    can help security teams process large amounts of data and identify
-    suspicious behaviour more efficiently.
-  </p>
-
-  <h3>Impact on My Selected Career</h3>
-  <p>
-    For an IoT Security Engineer, AI can support the detection of
-    unusual communication between connected devices and identify
-    possible cyberattacks. As IoT environments become more complex,
-    AI-assisted security tools may help engineers monitor device
-    activities and investigate potential threats more effectively.
-  </p>
-
-  <p>
-    However, engineers will still need to verify security alerts,
-    identify false positives and make appropriate decisions when
-    responding to threats.
-  </p>
-
-  <h3>New Skills and Knowledge Required</h3>
-  <ul>
-    <li>Understanding AI-based threat detection tools.</li>
-    <li>Analysing security alerts and suspicious network activities.</li>
-    <li>Evaluating AI-generated results and identifying false positives.</li>
-  </ul>
-</div>
-
-<!-- EXPANSION OF IOT -->
-<div class="section-heading" style="margin-top:45px;">
-  <h2>THE GROWTH<br>OF IoT.</h2>
-  <span class="section-number">04.2 / EMERGING DEVELOPMENT</span>
-</div>
-
-<div class="panel pink reveal">
-  <h3>Expansion of the Internet of Things (IoT)</h3>
-
-  <p>
-    The use of IoT technology is expanding across industries such as
-    healthcare, manufacturing, transportation and smart cities.
-    More devices, including wearable technology, sensors and smart
-    equipment, are becoming connected to communication networks.
-  </p>
-
-  <h3>Impact on My Selected Career</h3>
-  <p>
-    The increasing number of connected devices creates more potential
-    entry points for cyberattacks. IoT Security Engineers will need
-    to protect larger and more complex environments by identifying
-    device vulnerabilities, securing communication channels and
-    ensuring that only authorised devices can access networks.
-  </p>
-
-  <p>
-    This development will increase the importance of securing devices
-    throughout their lifecycle, from initial configuration to
-    software and firmware updates.
-  </p>
-
-  <h3>New Skills and Knowledge Required</h3>
-  <ul>
-    <li>Conducting IoT vulnerability assessments.</li>
-    <li>Securing device configurations and firmware updates.</li>
-    <li>Implementing device authentication and secure communication.</li>
-    <li>Managing security across multiple connected devices.</li>
-  </ul>
-</div>
-
-<!-- CYBERSECURITY AUTOMATION -->
-<div class="section-heading" style="margin-top:45px;">
-  <h2>SMARTER<br>SECURITY.</h2>
-  <span class="section-number">04.3 / EMERGING DEVELOPMENT</span>
-</div>
-
-<div class="panel green reveal">
-  <h3>Cybersecurity Automation</h3>
-
-  <p>
-    Cybersecurity automation involves using software and predefined
-    rules to perform security tasks with less manual intervention.
-    These tasks may include continuous network monitoring, generating
-    security alerts, identifying suspicious connections and
-    supporting incident response activities.
-  </p>
-
-  <h3>Impact on My Selected Career</h3>
-  <p>
-    For an IoT Security Engineer, automation can help monitor
-    activities across multiple connected devices and identify
-    suspicious behaviour more quickly. Automated security systems
-    may also trigger predefined responses, such as alerting
-    administrators or temporarily blocking suspicious connections.
-  </p>
-
-  <p>
-    Engineers will need to understand how to configure these systems,
-    review their results and ensure that automated responses do not
-    disrupt legitimate device communication.
-  </p>
-
-  <h3>New Skills and Knowledge Required</h3>
-  <ul>
-    <li>Understanding security monitoring and SIEM tools.</li>
-    <li>Analysing system logs and security alerts.</li>
-    <li>Configuring automated monitoring rules.</li>
-    <li>Understanding incident response workflows and automated security controls.</li>
-  </ul>
-</div>
-
-<!-- PERSONAL PREPARATION -->
-<div class="section-heading" style="margin-top:45px;">
-  <h2>MY FUTURE<br>PREPARATION.</h2>
-  <span class="section-number">04.4 / PERSONAL DEVELOPMENT</span>
-</div>
-
-<div class="panel orange reveal">
-  <div class="sticker">🚀</div>
-  <h3>My Preparation for Future Changes</h3>
-
-  <p>
-    To prepare for these developments, I intend to strengthen my
-    knowledge of networking, cybersecurity and IoT security through
-    my academic studies and independent learning.
-  </p>
-
-  <ol>
-    <li>
-      <strong>Improve my technical foundation</strong>
-      <p>
-        Learn more about network protocols, encryption,
-        authentication and network security.
-      </p>
-    </li>
-
-    <li>
-      <strong>Gain practical experience</strong>
-      <p>
-        Apply security practices to IoT projects involving ESP32,
-        Arduino, sensors and connected devices.
-      </p>
-    </li>
-
-    <li>
-      <strong>Explore security tools</strong>
-      <p>
-        Gain exposure to network monitoring platforms, SIEM tools
-        and automated threat detection systems.
-      </p>
-    </li>
-
-    <li>
-      <strong>Pursue professional development</strong>
-      <p>
-        Explore relevant certifications such as CompTIA Security+
-        and Cisco CCNA as future learning goals.
-      </p>
-    </li>
-  </ol>
-
-  <p>
-    My aim is to continuously improve my technical abilities and
-    stay updated with cybersecurity developments so that I can
-    prepare myself for a future career as an IoT Security Engineer.
-  </p>
-</div>
-
 </section>
 
 <section class="section" id="skills">
