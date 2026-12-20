@@ -645,7 +645,25 @@ footer strong { color: var(--yellow); }
   object-fit: cover;
   display: block;
 }
+/* Square supporting evidence images */
+.evidence-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff3df;
+}
 
+.evidence-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
 </style>
 </head>
 
